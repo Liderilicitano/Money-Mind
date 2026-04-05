@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Money Mind Nuevo Movimiento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header></header>
+  <nav class="navbar">
+    <a href="index.html">Inicio</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="movimientos.html">Movimientos</a>
+    <a href="nuevo-movimiento.html" class="activo">Añadir</a>
+    <a href="login.html">Login</a>
+  </nav>
+  <main>
+    <form for="registro movimiento" method="post">
+      <ul>
+        <li>
+          <label>Tipo:</label></br>
+          <select id="ingreso/gasto" name="ingreso/gasto">
+            <option>Ingreso</option>
+            <option>Gasto</option>
+          </select>
+        </li>
+        <li>
+          <label>Cantidad:</label></br>
+          <input type="number" id="cantidad" name="cantidad" placeholder="Introduce cantidad" required autofocus>
+        </li>
+        <li>
+          <label>Fecha:</label></br>
+          <input type="date" id="fecha_entrada" name="fecha_entrada" required>
+        </li>
+        <li>
+          <label>Categoría:</label></br>
+          <select id="cat" name="cat">
+            <option value="" selected="selected"> SELECCIONA CATEGORIA </option> 
+            <option value="Comunidad">Comunidad</option>
+            <option value="Casa">Casa</option>
+            <option value="Ropa">Ropa</option>
+            <option value="Entretenimiento">Entretenimiento</option>
+            <option value="Salud y Bienestar">Salud y Bienestar</option>
+            <option value="Educacion">Educacion</option>
+            <option value="Regalos">Regalos</option>
+            <option value="Salario">Salario</option>
+            <option value="Reembolso">Reembolso</option>
+            <option value="Alquiler">Alquiler</option>
+            <option value="Bonus">Bonus</option>
+            <option value="Otros">Otros</option>
+
+</select>
+        </li>
+        <li>
+          <label>Descripción:</label></br>
+          <textarea id="descripcion" name="descripcion" cols="40" rows="5"></textarea>
+        </li>
+        <li>
+        <input type="submit" id="Guardar Movimiento" value="Guardar movimiento" />
+        </li>
+      </ul>
+    </form>
+  </main>
+  <footer class="pie">
+  <p>📧 contacto@moneymind.com © 2026 Money Mind</p>
+</footer>
+</body>
+
+</html>
